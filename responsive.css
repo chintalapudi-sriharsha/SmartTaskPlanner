@@ -1,0 +1,48 @@
+/* ------------------ Responsive Styles ------------------ */
+@media (max-width: 768px) {
+
+    /* Top bar stacking */
+    .top-bar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* Task input and filters full width */
+    .task-input-box input,
+    .task-input-box select,
+    .task-input-box button,
+    .filters-box input,
+    .filters-box select,
+    .utilities button {
+        display: block;
+        margin-bottom: 10px;
+        width: 100%;
+    }
+
+    /* Task item stacked for mobile */
+    .task-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .task-buttons {
+        margin-top: 5px;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .task-buttons button {
+        margin-bottom: 5px;
+    }
+
+    /* Progress area padding */
+    .progress-area {
+        padding: 15px;
+    }
+
+    /* Calendar and analytics padding */
+    .calendar-section,
+    .analytics {
+        padding: 15px;
+    }
+}

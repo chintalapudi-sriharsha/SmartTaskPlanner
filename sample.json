@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Finish Math Assignment",
+    "desc": "Complete chapter 5 problems",
+    "deadline": "2025-12-31",
+    "priority": "High",
+    "category": "Study",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "title": "Team Meeting",
+    "desc": "Discuss project progress",
+    "deadline": "2025-12-30",
+    "priority": "Medium",
+    "category": "Work",
+    "completed": false
+  },
+  {
+    "id": 3,
+    "title": "Grocery Shopping",
+    "desc": "Buy fruits and vegetables",
+    "deadline": "2025-12-29",
+    "priority": "Low",
+    "category": "Personal",
+    "completed": true
+  },
+  {
+    "id": 4,
+    "title": "Morning Exercise",
+    "desc": "30 minutes jogging",
+    "deadline": "2025-12-31",
+    "priority": "Medium",
+    "category": "Health",
+    "completed": false
+  }
+]

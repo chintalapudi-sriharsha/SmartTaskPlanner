@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Task & Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="dark.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <h1>Smart Task & Study Planner</h1>
+        <label>Dark Mode <input type="checkbox" id="themeToggle"></label>
+    </div>
+
+    <!-- Task Container -->
+    <div class="task-container">
+        <h2>Tasks</h2>
+        <div class="task-input-box">
+            <input type="text" id="taskTitle" placeholder="Task Title">
+            <input type="text" id="taskDesc" placeholder="Description">
+            <input type="date" id="taskDeadline">
+            <select id="taskPriority">
+                <option value="High">High Priority</option>
+                <option value="Medium">Medium Priority</option>
+                <option value="Low">Low Priority</option>
+            </select>
+            <select id="taskCategory">
+                <option value="Study">Study</option>
+                <option value="Work">Work</option>
+                <option value="Personal">Personal</option>
+                <option value="Health">Health</option>
+            </select>
+            <button id="addTaskBtn">Add Task</button>
+        </div>
+
+        <div class="filters-box">
+            <input type="text" id="searchBox" placeholder="Search tasks...">
+            <select id="filterCategory">
+                <option value="All">All Categories</option>
+                <option value="Study">Study</option>
+                <option value="Work">Work</option>
+                <option value="Personal">Personal</option>
+                <option value="Health">Health</option>
+            </select>
+            <select id="filterStatus">
+                <option value="All">All Status</option>
+                <option value="Pending">Pending</option>
+                <option value="Completed">Completed</option>
+            </select>
+        </div>
+
+        <ul id="taskContainer"></ul>
+
+        <div class="utilities">
+            <button id="clearCompleted">Clear Completed</button>
+            <button id="resetAll">Reset All</button>
+        </div>
+    </div>
+
+    <!-- Progress Block -->
+    <div class="progress-area">
+        <div class="progress-bar">
+            <div id="progressFill"></div>
+        </div>
+        <div id="progressText"></div>
+    </div>
+
+    <!-- Calendar Block -->
+    <div class="calendar-section" id="calendarBox">
+        <h2>Calendar / Remainders</h2>
+    </div>
+
+    <!-- Analytics Block -->
+    <div class="analytics">
+        <h2>Analytics</h2>
+        <div>Tasks completed today: <span id="todayCount">0</span></div>
+        <div>Tasks completed this week (%): <span id="weekRate">0%</span></div>
+        <div>Tasks completed this month: <span id="monthCount">0</span></div>
+    </div>
+
+    <!-- Footer / Quotation -->
+    <footer>
+        <p>&copy; 2025 Sri Harsha | Smart Task Planner</p>
+        <blockquote>"The secret of getting ahead is getting started." </blockquote>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

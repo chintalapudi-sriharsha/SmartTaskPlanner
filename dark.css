@@ -1,0 +1,51 @@
+/* ------------------ Dark Mode ------------------ */
+.dark-mode {
+    background: #121212;
+    color: #e0e0e0;
+}
+
+/* Task container, progress, calendar, analytics */
+.dark-mode .task-container,
+.dark-mode .progress-area,
+.dark-mode .calendar-section,
+.dark-mode .analytics {
+    background: #1e1e1e;
+    color: #e0e0e0;
+    border: 1px solid #333;
+}
+
+/* Inputs and selects */
+.dark-mode input,
+.dark-mode select {
+    background: #2c2c2c;
+    color: #e0e0e0;
+    border: 1px solid #444;
+}
+
+/* Buttons */
+.dark-mode button {
+    background: #4b6cb7;
+    color: #fff;
+    border: none;
+}
+
+/* Task items */
+.dark-mode .task-item {
+    background: #2c2c2c;
+    border: 1px solid #444;
+}
+
+/* Priority colors in dark mode */
+.dark-mode .priority-high { color: #ff4b5c; font-weight: bold; }
+.dark-mode .priority-medium { color: #ffa500; font-weight: bold; }
+.dark-mode .priority-low { color: #32cd32; font-weight: bold; }
+
+/* Progress bar */
+.dark-mode .progress-bar {
+    background: #333;
+}
+
+.dark-mode #progressFill {
+    background: #6a82fb;
+    color: #fff;
+}
